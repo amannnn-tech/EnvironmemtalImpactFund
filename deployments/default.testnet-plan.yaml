@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: EnvironmemtalImpactFund
+            expected-sender: ST53R7Z6MSXZ3TNXXFJRRS39N8223ARGWDA31PPG
+            cost: 2410
+            path: "contracts\\EnvironmemtalImpactFund.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
